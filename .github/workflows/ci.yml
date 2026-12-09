@@ -41,21 +41,21 @@ jobs:
     strategy:
       matrix:
         include:
-          - distro: rockylinux9
+          - distro: rockylinux10
             playbook: converge.yml
-          - distro: ubuntu2204
+          - distro: ubuntu2604
             playbook: converge.yml
-          - distro: debian12
+          - distro: debian13
             playbook: converge.yml
 
           # Test other role features.
-          - distro: ubuntu2204
+          - distro: ubuntu2604
             playbook: http-port.yml
-          - distro: ubuntu2204
+          - distro: ubuntu2604
             playbook: prefix.yml
-          - distro: ubuntu2204
+          - distro: ubuntu2604
             playbook: plugins-with-home.yml
-          - distro: rockylinux9
+          - distro: rockylinux10
             playbook: jenkins-version.yml
 
     steps:
